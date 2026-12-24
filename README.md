@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner.jpg" alt="itty-bitty — unaligned bitfield & hex inspector" width="100%">
+</p>
 # itty-bitty
 
 A CLI tool for reading arbitrary-sized bitfields from files at any bit offset.
